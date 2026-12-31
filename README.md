@@ -1,6 +1,6 @@
 # Hi, I'm Elroy 👋
 
-I'm a tech enthusiast who learns by building. When I get curious about something, I make a project out of it: so far that's a pirate-frog platformer and a slow drive through the mountains.
+Tech enthusiast - likes building things and learning how they work. Mac apps, browser games and whatever I get curious about next.
 
 Right now I'm exploring AI tools and what I can build with them. My background is in HR.
 
